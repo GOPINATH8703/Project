@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gopinath — Aspiring Web Developer | Monochrome Portfolio</title>
+  <meta name="description" content="Monochrome black-and-white full-page horizontal portfolio of Gopinath, B.Sc Computer Science student at Government Arts College (Autonomous), Kumbakonam (Bharathidasan University) and aspiring Full Stack Web Developer." />
+  <meta name="keywords" content="Gopinath, Web Developer, Aspiring Web Developer, Full Stack Developer, HTML, CSS, JavaScript, Portfolio, Kumbakonam" />
+  <meta name="author" content="Gopinath" />
+  <meta name="theme-color" content="#000000" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Gopinath — Aspiring Web Developer" />
+  <meta property="og:description" content="Building Digital Experiences Through Code. A spacious monochrome full-page horizontal portfolio by Gopinath." />
+  <meta property="og:image" content="assets/images/profile/gopinath-profile.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Editorial Typography (non-blocking load with clean system fallback) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  </noscript>
+
+  <!-- Pure Frontend Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <script>
+    document.documentElement.classList.remove('no-js');
+    document.documentElement.classList.add('js-enabled');
+    (function () {
+      var saved = 'dark';
+      try {
+        saved = localStorage.getItem('gopinath-theme') === 'light' ? 'light' : 'dark';
+      } catch (_e) {}
+      document.documentElement.setAttribute('data-theme', saved);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Monochrome Preloader -->
+  <div id="page-loader" class="page-loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-brand">
+        <span class="loader-mark">G.</span>
+        <span class="loader-label">GOPINATH // PORTFOLIO</span>
+      </div>
+      <div class="loader-track">
+        <div class="loader-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Edge Fade Scrim (smoothly dissolves scrolled content under the header) -->
+  <div id="viewport-top-fade" class="viewport-top-fade" aria-hidden="true"></div>
+
+  <!-- Minimal Fixed Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#home" class="brand-logo" data-section="home" aria-label="Gopinath Home">
+        <span class="brand-monogram">G</span>
+        <span class="brand-text">GOPINATH.</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#journey" class="nav-link" data-section="journey">Journey</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle-btn"
+          id="theme-toggle-btn"
+          aria-label="Switch to Light Mode"
+          aria-pressed="false"
+          title="Toggle Dark / Light Theme"
+        >
+          <svg class="theme-icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="theme-icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+          <span class="theme-toggle-label">Light</span>
+        </button>
+        <a href="#resume" class="btn btn-sm btn-outline" data-section="resume">Resume</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" data-close-drawer></div>
+    <nav class="mobile-drawer-panel" aria-label="Mobile Navigation">
+      <div class="mobile-drawer-header">
+        <span class="mono-tag">INDEX // CHAPTERS</span>
+        <button type="button" class="drawer-close" id="drawer-close" aria-label="Close navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link" data-section="home"><span class="nav-num">01</span> Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-section="about"><span class="nav-num">02</span> About</a></li>
+        <li><a href="#skills" class="mobile-nav-link" data-section="skills"><span class="nav-num">03</span> Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link" data-section="projects"><span class="nav-num">04</span> Projects</a></li>
+        <li><a href="#case-studies" class="mobile-nav-link" data-section="case-studies"><span class="nav-num">05</span> Case Studies</a></li>
+        <li><a href="#journey" class="mobile-nav-link" data-section="journey"><span class="nav-num">06</span> Journey</a></li>
+        <li><a href="#certifications" class="mobile-nav-link" data-section="certifications"><span class="nav-num">07</span> Certifications</a></li>
+        <li><a href="#resume" class="mobile-nav-link" data-section="resume"><span class="nav-num">08</span> Resume</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-section="contact"><span class="nav-num">09</span> Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <button type="button" id="mobile-theme-toggle" class="btn btn-outline btn-full mobile-theme-btn" aria-pressed="false">
+          Switch to Light Mode
+        </button>
+        <a href="assets/resume/Gopinath-Resume.pdf" download="Gopinath-Resume.pdf" class="btn btn-primary btn-full">Download Resume (PDF)</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- FULL-PAGE HORIZONTAL STAGE -->
+  <main id="horizontal-viewport" class="horizontal-viewport" tabindex="0" aria-label="Full-Page Horizontal Portfolio">
+    <div id="horizontal-track" class="horizontal-track">
+
+      <!-- SECTION 01 — HERO / INTRODUCTION -->
+      <section id="home" class="h-panel hero-panel is-active" data-panel="0" data-nav="home">
+        <svg class="hero-editorial-curves" viewBox="0 0 1440 760" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0,760 Q180,40 360,760" />
+          <path d="M180,760 Q360,40 540,760" />
+          <path d="M360,760 Q540,40 720,760" />
+          <path d="M540,760 Q720,40 900,760" />
+          <path d="M720,760 Q900,40 1080,760" />
+          <path d="M900,760 Q1080,40 1260,760" />
+          <path d="M1080,760 Q1260,40 1440,760" />
+        </svg>
+
+        <div class="panel-inner">
+          <div class="hero-index-strip">
+            <div class="index-col anim-hero-index" style="--i: 0;">
+              <span class="index-col-label">IDENTITY</span>
+              <ul class="index-col-list">
+                <li><span class="diamond" aria-hidden="true">❖</span> Gopinath</li>
+                <li><span class="diamond" aria-hidden="true">❖</span> Aspiring Web Developer</li>
+              </ul>
+            </div>
+            <div class="index-col anim-hero-index" style="--i: 1;">
+              <span class="index-col-label">EDUCATION</span>
+              <ul class="index-col-list">
+                <li><span class="diamond" aria-hidden="true">❖</span> B.Sc Computer Science</li>
+                <li><span class="diamond" aria-hidden="true">❖</span> GAC (Autonomous), Kumbakonam</li>
+              </ul>
+            </div>
+            <div class="index-col anim-hero-index" style="--i: 2;">
+              <span class="index-col-label">DIRECTION</span>
+              <ul class="index-col-list">
+                <li><span class="diamond" aria-hidden="true">❖</span> Full Stack Developer</li>
+                <li><span class="diamond" aria-hidden="true">❖</span> Tamil · English</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="hero-grid">
+            <div class="hero-content">
+              <div class="hero-eyebrow anim-hero-curtain" style="--d: 0.08s;">
+                <span class="bw-pulse" aria-hidden="true"></span>
+                <span class="mono-tag">01 // GOPINATH · WEB DEVELOPER</span>
+              </div>
+
+              <h1 class="hero-title anim-hero-curtain" style="--d: 0.16s;">
+                Building Digital Experiences Through <span class="title-outline">Code.</span>
+              </h1>
+
+              <p class="hero-intro anim-hero-curtain" style="--d: 0.26s;">
+                I'm <strong>Gopinath</strong>, an aspiring Web Developer passionate about building modern, responsive and user-friendly digital experiences.
+              </p>
+
+              <div class="hero-cta-group anim-hero-curtain" style="--d: 0.34s;">
+                <a href="#projects" class="btn btn-primary" data-section="projects">
+                  <span>View Projects</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7" />
+                  </svg>
+                </a>
+                <a href="assets/resume/Gopinath-Resume.pdf" download="Gopinath-Resume.pdf" class="btn btn-outline">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" y1="15" x2="12" y2="3" />
+                  </svg>
+                  <span>Download Resume</span>
+                </a>
+              </div>
+
+              <div class="hero-bottom-bar anim-hero-curtain" style="--d: 0.42s;">
+                <div class="hero-socials" aria-label="Social Media Links">
+                  <span class="socials-caption">Connect</span>
+                  <div class="social-pill-row">
+                    <a href="#contact" class="social-icon-link" data-social="email" aria-label="Email" title="Email">
+                      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    </a>
+                    <a href="#contact" class="social-icon-link" data-social="github" aria-label="GitHub" title="GitHub">
+                      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                    </a>
+                    <a href="#contact" class="social-icon-link" data-social="linkedin" aria-label="LinkedIn" title="LinkedIn">
+                      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                    <a href="#contact" class="social-icon-link" data-social="instagram" aria-label="Instagram" title="Instagram">
+                      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                  </div>
+                </div>
+
+                <button type="button" class="scroll-cue-btn" data-next-panel aria-label="Scroll to About">
+                  <span>SCROLL TO EXPLORE</span>
+                  <span class="cue-track" aria-hidden="true"><span class="cue-runner"></span></span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Interactive Dust-Particle Portrait Stage (Canvas Particle Disintegration + Reconstruction) -->
+            <div class="hero-visual anim-hero-photo">
+              <div class="profile-frame interactive-image-stage" id="profile-frame" tabindex="0" aria-label="Interactive portrait of Gopinath — hover or touch to scatter dust particles">
+                <div class="profile-corner tl" aria-hidden="true"></div>
+                <div class="profile-corner tr" aria-hidden="true"></div>
+                <div class="profile-corner bl" aria-hidden="true"></div>
+                <div class="profile-corner br" aria-hidden="true"></div>
+
+                <canvas id="portrait-particle-canvas" class="particle-canvas" aria-hidden="true"></canvas>
+
+                <div class="profile-image-wrap">
+                  <img
+                    src="assets/images/profile/gopinath-profile.jpg"
+                    alt="Portrait of Gopinath, Aspiring Web Developer"
+                    class="profile-image"
+                    width="640"
+                    height="400"
+                    loading="eager"
+                  />
+                  <div class="image-glare-layer" aria-hidden="true"></div>
+                  <div class="image-hover-badge" aria-hidden="true">GOPINATH // B.Sc CS</div>
+                </div>
+
+                <div class="profile-caption-bar">
+                  <div class="caption-left">
+                    <span class="caption-dot" aria-hidden="true"></span>
+                    <span>HOVER OR TOUCH PORTRAIT</span>
+                  </div>
+                  <span class="caption-code">B.Sc CS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 02 — ABOUT ME -->
+      <section id="about" class="h-panel about-panel" data-panel="1" data-nav="about">
+        <div class="panel-inner">
+          <div class="panel-header anim-about-wipe">
+            <span class="section-index">02 // ABOUT ME</span>
+            <h2 class="section-title">Crafting purposeful web applications with clarity and craft.</h2>
+          </div>
+
+          <div class="about-editorial-grid">
+            <div class="about-narrative">
+              <p class="lead-paragraph anim-about-para" style="--i: 0;">
+                I am <strong>Gopinath</strong>, a Computer Science student at <strong>Government Arts College (Autonomous), Kumbakonam</strong>, affiliated with <strong>Bharathidasan University</strong>, dedicated to building clean, responsive, and user-focused web software.
+              </p>
+              <p class="body-paragraph anim-about-para" style="--i: 1;">
+                My web development journey began with mastering semantic HTML5, intentional CSS3 layouts, and interactive JavaScript in the browser. From there, I expanded into backend engineering with <strong>PHP</strong> and relational database architecture using <strong>MySQL</strong> and <strong>SQL</strong>.
+              </p>
+              <p class="body-paragraph anim-about-para" style="--i: 2;">
+                Across academic and personal projects—ranging from examination automation and alumni directories to car rental booking, attendance tracking, career analytics, and ServiceNow access-control practice—I strive for structured logic and refined usability. My career goal is to become a skilled <strong>Full Stack Developer</strong>.
+              </p>
+            </div>
+
+            <aside class="about-dossier" aria-label="Developer Profile Summary">
+              <div class="dossier-card">
+                <div class="dossier-row anim-dossier-row" style="--i: 0;">
+                  <span class="dossier-key">Degree</span>
+                  <span class="dossier-val">B.Sc Computer Science</span>
+                </div>
+                <div class="dossier-row anim-dossier-row" style="--i: 1;">
+                  <span class="dossier-key">Institution</span>
+                  <span class="dossier-val">Government Arts College (Autonomous), Kumbakonam</span>
+                </div>
+                <div class="dossier-row anim-dossier-row" style="--i: 2;">
+                  <span class="dossier-key">University</span>
+                  <span class="dossier-val">Bharathidasan University</span>
+                </div>
+                <div class="dossier-row anim-dossier-row" style="--i: 3;">
+                  <span class="dossier-key">Career Ambition</span>
+                  <span class="dossier-val">Full Stack Developer</span>
+                </div>
+                <div class="dossier-row anim-dossier-row" style="--i: 4;">
+                  <span class="dossier-key">Languages</span>
+                  <span class="dossier-val">Tamil, English</span>
+                </div>
+                <div class="dossier-row anim-dossier-row" style="--i: 5;">
+                  <span class="dossier-key">Certification</span>
+                  <span class="dossier-val">MongoDB Certificate</span>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 03 — TECHNICAL SKILLS -->
+      <section id="skills" class="h-panel skills-panel" data-panel="2" data-nav="skills">
+        <div class="panel-inner">
+          <div class="panel-header anim-skills-head">
+            <span class="section-index">03 // TECHNICAL SKILLS</span>
+            <h2 class="section-title">Core stack across interface, server &amp; data.</h2>
+            <p class="section-subtitle">
+              Organized cleanly by architectural layer—focused on practical implementation without fabricated percentage metrics.
+            </p>
+          </div>
+
+          <div class="skills-horizontal-grid">
+            <article class="skill-category-card anim-skill-col" style="--i: 0;">
+              <header class="skill-cat-header">
+                <span class="skill-cat-index">A / FRONTEND</span>
+                <h3 class="skill-cat-title">Interface &amp; Browser</h3>
+              </header>
+              <div class="skill-items">
+                <div class="skill-tile">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 3h16l-1.5 15.5L12 21l-6.5-2.5L4 3z"/><path d="M8 8h8l-.3 3H8.5l.3 3.5L12 15.5l3.2-1 .3-2.5"/></svg>
+                  </div>
+                  <div>
+                    <h4>HTML5</h4>
+                    <p>Semantic document architecture and accessible landmarks.</p>
+                  </div>
+                </div>
+                <div class="skill-tile">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 9h8M8 13h5M8 17h8"/></svg>
+                  </div>
+                  <div>
+                    <h4>CSS3</h4>
+                    <p>Grid, Flexbox, custom properties, and responsive motion.</p>
+                  </div>
+                </div>
+                <div class="skill-tile">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+                  </div>
+                  <div>
+                    <h4>JavaScript</h4>
+                    <p>DOM orchestration, interactive filtering, and scroll physics.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="skill-category-card anim-skill-col" style="--i: 1;">
+              <header class="skill-cat-header">
+                <span class="skill-cat-index">B / BACKEND &amp; DATABASE</span>
+                <h3 class="skill-cat-title">Logic &amp; Relational Data</h3>
+              </header>
+              <div class="skill-items">
+                <div class="skill-tile">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="6" width="20" height="12" rx="6"/><path d="M7 15v-5h2a1.5 1.5 0 0 1 0 3H7M12 9v6M15 15v-5h2a1.5 1.5 0 0 1 0 3h-2"/></svg>
+                  </div>
+                  <div>
+                    <h4>PHP</h4>
+                    <p>Server-side logic, form processing, and data integration.</p>
+                  </div>
+                </div>
+                <div class="skill-tile">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg>
+                  </div>
+                  <div>
+                    <h4>MySQL</h4>
+                    <p>Normalized schemas, relational tables, and CRUD workflows.</p>
+                  </div>
+                </div>
+                <div class="skill-tile">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="18" cy="17" r="2"/></svg>
+                  </div>
+                  <div>
+                    <h4>SQL</h4>
+                    <p>Structured querying, joins, and summary reporting.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="skill-category-card anim-skill-col" style="--i: 2;">
+              <header class="skill-cat-header">
+                <span class="skill-cat-index">C / TOOLS</span>
+                <h3 class="skill-cat-title">Version Control</h3>
+              </header>
+              <div class="skill-items">
+                <div class="skill-tile">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="8" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M6 8.5v7M8.5 6.5c4 0 7 .5 7 1.5"/></svg>
+                  </div>
+                  <div>
+                    <h4>Git</h4>
+                    <p>Branching discipline, clean commit history, and local tracking.</p>
+                  </div>
+                </div>
+                <div class="skill-tile">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/></svg>
+                  </div>
+                  <div>
+                    <h4>GitHub</h4>
+                    <p>Remote repository management and static deployment.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="skill-category-card anim-skill-col" style="--i: 3;">
+              <header class="skill-cat-header">
+                <span class="skill-cat-index">D / ADDITIONAL</span>
+                <h3 class="skill-cat-title">Data &amp; Responsive UI</h3>
+              </header>
+              <div class="skill-items">
+                <div class="skill-tile">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 4c-2 0-2 2-2 4s-2 4-2 4 2 2 2 4 0 4 2 4M16 4c2 0 2 2 2 4s2 4 2 4-2 2-2 4 0 4-2 4"/></svg>
+                  </div>
+                  <div>
+                    <h4>JSON</h4>
+                    <p>Structured data modeling and lightweight interchange.</p>
+                  </div>
+                </div>
+                <div class="skill-tile">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="14" height="10" rx="2"/><rect x="16" y="10" width="6" height="10" rx="1.5"/><path d="M6 18h6"/></svg>
+                  </div>
+                  <div>
+                    <h4>Responsive Web Design</h4>
+                    <p>Adaptive fluid layouts built for desktop, tablet, and mobile.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 04 — SELECTED PROJECTS -->
+      <section id="projects" class="h-panel projects-panel" data-panel="3" data-nav="projects">
+        <div class="panel-inner">
+          <div class="panel-header-split anim-projects-head">
+            <div>
+              <span class="section-index">04 // SELECTED PROJECTS</span>
+              <h2 class="section-title">Seven verified builds.</h2>
+              <p class="section-subtitle">
+                Hover over any code-rendered preview for live interactive feedback, or browse the project deck below.
+              </p>
+            </div>
+
+            <div class="projects-controls-bar">
+              <div class="project-filters" role="tablist" aria-label="Filter projects by category">
+                <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (7)</button>
+                <button type="button" class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full Stack PHP</button>
+                <button type="button" class="filter-btn" data-filter="web-json" role="tab" aria-selected="false">Web &amp; JSON</button>
+                <button type="button" class="filter-btn" data-filter="analytics" role="tab" aria-selected="false">Analytics</button>
+                <button type="button" class="filter-btn" data-filter="platform" role="tab" aria-selected="false">ServiceNow</button>
+              </div>
+              <div class="deck-nav-btns">
+                <button type="button" id="deck-prev-btn" class="deck-arrow-btn" aria-label="Slide projects left">←</button>
+                <button type="button" id="deck-next-btn" class="deck-arrow-btn" aria-label="Slide projects right">→</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="projects-grid" class="projects-deck-viewport" aria-live="polite">
+            <!-- Populated dynamically by js/projects.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 05 — PROJECT CASE STUDIES -->
+      <section id="case-studies" class="h-panel case-studies-panel" data-panel="4" data-nav="projects">
+        <div class="panel-inner">
+          <div class="panel-header-split anim-case-head">
+            <div>
+              <span class="section-index">05 // PROJECT CASE STUDIES</span>
+              <h2 class="section-title">Architecture &amp; system breakdowns.</h2>
+            </div>
+            <div class="case-study-selector" id="case-study-tabs" role="tablist" aria-label="Choose a project case study">
+              <!-- Populated dynamically by js/projects.js -->
+            </div>
+          </div>
+
+          <div class="case-study-spotlight anim-case-blueprint" id="case-study-spotlight">
+            <!-- Populated dynamically by js/projects.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 06 — EDUCATION & JOURNEY -->
+      <section id="journey" class="h-panel journey-panel" data-panel="5" data-nav="journey">
+        <div class="panel-inner">
+          <div class="panel-header anim-journey-head">
+            <span class="section-index">06 // EDUCATION &amp; JOURNEY</span>
+            <h2 class="section-title">Academic foundation &amp; technical progression.</h2>
+            <p class="section-subtitle">
+              Tracing my Computer Science degree and verified project milestones.
+            </p>
+          </div>
+
+          <div class="h-timeline-container">
+            <div class="h-timeline-rail" aria-hidden="true">
+              <div class="h-timeline-fill anim-rail-draw" id="timeline-progress"></div>
+            </div>
+
+            <div class="h-timeline-cards">
+              <article class="timeline-card anim-milestone" style="--i: 0;">
+                <div class="timeline-top">
+                  <span class="timeline-num">01</span>
+                  <span class="timeline-badge">ACADEMIC DEGREE</span>
+                </div>
+                <h3>B.Sc Computer Science</h3>
+                <p class="timeline-place">Government Arts College (Autonomous), Kumbakonam · Bharathidasan University</p>
+                <p class="timeline-desc">
+                  Built formal Computer Science fundamentals in programming logic, database concepts, and semantic web authoring.
+                </p>
+              </article>
+
+              <article class="timeline-card anim-milestone" style="--i: 1;">
+                <div class="timeline-top">
+                  <span class="timeline-num">02</span>
+                  <span class="timeline-badge">FULL STACK BUILDS</span>
+                </div>
+                <h3>Database-Driven Web Apps</h3>
+                <p class="timeline-place">PHP · MySQL · JSON · JavaScript</p>
+                <p class="timeline-desc">
+                  Engineered <strong>COE Automation</strong>, <strong>College Attendance Management</strong>, <strong>GAC Alumni Association</strong>, and <strong>VK Motors</strong>.
+                </p>
+              </article>
+
+              <article class="timeline-card anim-milestone" style="--i: 2;">
+                <div class="timeline-top">
+                  <span class="timeline-num">03</span>
+                  <span class="timeline-badge">ANALYTICS &amp; ITSM</span>
+                </div>
+                <h3>Visualization &amp; Governance</h3>
+                <p class="timeline-place">Chart.js · ServiceNow · MongoDB</p>
+                <p class="timeline-desc">
+                  Created <strong>AI Career Copilot</strong>, modeled <strong>Cloud Profit Optimization</strong>, earned the <strong>MongoDB Certificate</strong>, and practiced <strong>ServiceNow</strong> ACLs.
+                </p>
+              </article>
+
+              <article class="timeline-card anim-milestone" style="--i: 3;">
+                <div class="timeline-top">
+                  <span class="timeline-num">04</span>
+                  <span class="timeline-badge">CAREER AMBITION</span>
+                </div>
+                <h3>Skilled Full Stack Developer</h3>
+                <p class="timeline-place">Continuous Craft &amp; Engineering</p>
+                <p class="timeline-desc">
+                  Advancing frontend architecture, dependable backend design, and responsive web craftsmanship.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 07 — CERTIFICATIONS -->
+      <section id="certifications" class="h-panel certifications-panel" data-panel="6" data-nav="journey">
+        <div class="panel-inner">
+          <div class="panel-header anim-cert-head">
+            <span class="section-index">07 // CERTIFICATIONS</span>
+            <h2 class="section-title">Verified credentials &amp; expandable slots.</h2>
+            <p class="section-subtitle">
+              Featuring the completed MongoDB Certificate alongside placeholder slots ready for upcoming certifications.
+            </p>
+          </div>
+
+          <div id="certifications-grid" class="certifications-grid">
+            <!-- Populated dynamically by js/projects.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 08 — RESUME -->
+      <section id="resume" class="h-panel resume-panel" data-panel="7" data-nav="journey">
+        <div class="panel-inner">
+          <div class="panel-header-split anim-resume-head">
+            <div>
+              <span class="section-index">08 // RESUME</span>
+              <h2 class="section-title">Curriculum Vitae &amp; Summary.</h2>
+            </div>
+            <div class="resume-actions">
+              <a href="assets/resume/Gopinath-Resume.pdf" download="Gopinath-Resume.pdf" class="btn btn-primary btn-sm">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                <span>Download PDF</span>
+              </a>
+              <button type="button" id="print-resume-btn" class="btn btn-outline btn-sm">Print Resume</button>
+            </div>
+          </div>
+
+          <div class="resume-sheet anim-resume-unfold" id="resume-sheet">
+            <div class="resume-sheet-header">
+              <div>
+                <h3 class="resume-name">GOPINATH</h3>
+                <p class="resume-role">Aspiring Web Developer · Career Goal: Full Stack Developer</p>
+              </div>
+              <div class="resume-contact-meta">
+                <span>B.Sc Computer Science</span>
+                <span>Government Arts College (Autonomous), Kumbakonam</span>
+                <span>Bharathidasan University · Tamil, English</span>
+              </div>
+            </div>
+
+            <div class="resume-sheet-body">
+              <div class="resume-col-main">
+                <div class="resume-block">
+                  <h4 class="resume-block-title">Profile Summary</h4>
+                  <p>
+                    Computer Science student and aspiring Web Developer passionate about creating modern, responsive, and user-friendly web applications across HTML5, CSS3, JavaScript, PHP, MySQL, JSON, Chart.js, and ServiceNow practice environments.
+                  </p>
+                </div>
+
+                <div class="resume-block">
+                  <h4 class="resume-block-title">Selected Projects</h4>
+                  <ul class="resume-project-list">
+                    <li><strong>COE Automation</strong> — College examination management system (HTML, CSS, JS, PHP, MySQL).</li>
+                    <li><strong>GAC Alumni Association</strong> — College alumni management platform (HTML, CSS, JS, PHP, JSON).</li>
+                    <li><strong>VK Motors</strong> — Car rental booking and management system (HTML, CSS, JS, PHP, JSON).</li>
+                    <li><strong>Cloud Profit Optimization</strong> — Resource allocation and profit management system (PHP, MySQL).</li>
+                    <li><strong>College Attendance Management</strong> — Student attendance management platform (HTML, CSS, JS, PHP, MySQL).</li>
+                    <li><strong>AI Career Copilot</strong> — Career guidance and analytics platform (HTML, CSS, JS, PHP, Chart.js).</li>
+                    <li><strong>ServiceNow Practice Projects</strong> — Incident management and access-control practice (ServiceNow Platform).</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="resume-col-side">
+                <div class="resume-block">
+                  <h4 class="resume-block-title">Education</h4>
+                  <p class="resume-edu-title">B.Sc Computer Science</p>
+                  <p class="resume-edu-sub">Government Arts College (Autonomous), Kumbakonam</p>
+                  <p class="resume-edu-sub">Bharathidasan University</p>
+                </div>
+
+                <div class="resume-block">
+                  <h4 class="resume-block-title">Technical Skills</h4>
+                  <div class="resume-skill-tags">
+                    <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                    <span>PHP</span><span>MySQL</span><span>SQL</span>
+                    <span>Git</span><span>GitHub</span><span>JSON</span>
+                    <span>Responsive Design</span>
+                  </div>
+                </div>
+
+                <div class="resume-block">
+                  <h4 class="resume-block-title">Certifications</h4>
+                  <p>MongoDB Certificate</p>
+                </div>
+
+                <div class="resume-block">
+                  <h4 class="resume-block-title">Languages</h4>
+                  <p>Tamil, English</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 09 — CONTACT & FOOTER -->
+      <section id="contact" class="h-panel contact-panel" data-panel="8" data-nav="contact">
+        <div class="panel-inner">
+          <div class="panel-header anim-contact-head">
+            <span class="section-index">09 // CONTACT</span>
+            <h2 class="section-title">Start a conversation.</h2>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info-panel anim-contact-left">
+              <h3 class="contact-panel-heading">Direct Channels</h3>
+              <p class="contact-panel-copy">
+                100% pure frontend HTML, CSS &amp; JavaScript. Configure your real URLs and email in <code>js/main.js</code>.
+              </p>
+
+              <div class="contact-channel-list">
+                <a href="mailto:gopinath.dev.placeholder@example.com" class="contact-channel-card" data-social="email">
+                  <span class="channel-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  </span>
+                  <div>
+                    <span class="channel-label">Email</span>
+                    <span class="channel-value" data-social-text="email">gopinath.dev.placeholder@example.com</span>
+                  </div>
+                </a>
+
+                <a href="#contact" class="contact-channel-card" data-social="github">
+                  <span class="channel-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                  </span>
+                  <div>
+                    <span class="channel-label">GitHub</span>
+                    <span class="channel-value" data-social-text="github">GitHub Profile (Placeholder)</span>
+                  </div>
+                </a>
+
+                <a href="#contact" class="contact-channel-card" data-social="linkedin">
+                  <span class="channel-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                  </span>
+                  <div>
+                    <span class="channel-label">LinkedIn</span>
+                    <span class="channel-value" data-social-text="linkedin">LinkedIn Profile (Placeholder)</span>
+                  </div>
+                </a>
+
+                <a href="#contact" class="contact-channel-card" data-social="instagram">
+                  <span class="channel-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                  </span>
+                  <div>
+                    <span class="channel-label">Instagram</span>
+                    <span class="channel-value" data-social-text="instagram">Instagram Profile (Placeholder)</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <form id="contact-form" class="contact-form anim-contact-right" novalidate>
+              <div class="hp-field" aria-hidden="true">
+                <label for="website">Leave empty</label>
+                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="contact-name">Name <span class="req">*</span></label>
+                  <input type="text" id="contact-name" name="name" placeholder="Your full name" required minlength="2" maxlength="80" autocomplete="name" />
+                  <span class="field-error" id="error-name"></span>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Email <span class="req">*</span></label>
+                  <input type="email" id="contact-email" name="email" placeholder="you@example.com" required maxlength="120" autocomplete="email" />
+                  <span class="field-error" id="error-email"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject <span class="req">*</span></label>
+                <input type="text" id="contact-subject" name="subject" placeholder="Project inquiry or collaboration" required minlength="3" maxlength="150" />
+                <span class="field-error" id="error-subject"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message <span class="req">*</span></label>
+                <textarea id="contact-message" name="message" rows="4" placeholder="Write your message..." required minlength="10" maxlength="2000"></textarea>
+                <span class="field-error" id="error-message"></span>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" id="contact-submit" class="btn btn-primary btn-sm">
+                  <span class="btn-label">Compose &amp; Send</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13" />
+                    <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                  </svg>
+                </button>
+                <span class="form-note">Pure JS validation + instant mailto draft</span>
+              </div>
+
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <!-- Integrated Monochrome Footer -->
+          <footer class="site-footer anim-footer-rise">
+            <div class="footer-brand">
+              <span class="brand-text">GOPINATH.</span>
+              <span class="footer-sep">·</span>
+              <span class="footer-copy">&copy; <span id="current-year">2026</span> All rights reserved.</span>
+            </div>
+
+            <div class="footer-actions">
+              <div class="footer-socials" aria-label="Footer Social Links">
+                <a href="#contact" class="social-icon-link" data-social="email" aria-label="Email">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </a>
+                <a href="#contact" class="social-icon-link" data-social="github" aria-label="GitHub">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                </a>
+                <a href="#contact" class="social-icon-link" data-social="linkedin" aria-label="LinkedIn">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+                <a href="#contact" class="social-icon-link" data-social="instagram" aria-label="Instagram">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a>
+              </div>
+
+              <button type="button" id="back-to-top" class="back-to-start-btn" aria-label="Return to Start">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M19 12H5M12 19l-7-7 7-7" />
+                </svg>
+                <span>Back to Start</span>
+              </button>
+            </div>
+          </footer>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Fixed Bottom Horizontal Control & Progress Bar -->
+  <div class="horizontal-hud" id="horizontal-hud" aria-label="Full-Page Horizontal Scroll Controls">
+    <div class="hud-progress-track">
+      <div class="hud-progress-fill" id="hud-progress-fill"></div>
+    </div>
+    <div class="hud-inner">
+      <div class="hud-chapter-readout">
+        <span class="hud-chapter-num" id="hud-chapter-num">01 / 09</span>
+        <span class="hud-chapter-name" id="hud-chapter-name">INTRODUCTION</span>
+      </div>
+
+      <div class="hud-dots" id="hud-dots" role="tablist" aria-label="Section Chapters">
+        <button type="button" class="hud-dot active" data-go-panel="0" aria-label="Go to Home"></button>
+        <button type="button" class="hud-dot" data-go-panel="1" aria-label="Go to About"></button>
+        <button type="button" class="hud-dot" data-go-panel="2" aria-label="Go to Skills"></button>
+        <button type="button" class="hud-dot" data-go-panel="3" aria-label="Go to Projects"></button>
+        <button type="button" class="hud-dot" data-go-panel="4" aria-label="Go to Case Studies"></button>
+        <button type="button" class="hud-dot" data-go-panel="5" aria-label="Go to Journey"></button>
+        <button type="button" class="hud-dot" data-go-panel="6" aria-label="Go to Certifications"></button>
+        <button type="button" class="hud-dot" data-go-panel="7" aria-label="Go to Resume"></button>
+        <button type="button" class="hud-dot" data-go-panel="8" aria-label="Go to Contact"></button>
+      </div>
+
+      <div class="hud-arrows">
+        <button type="button" id="hud-prev" class="hud-arrow-btn" aria-label="Previous section">← Prev</button>
+        <button type="button" id="hud-next" class="hud-arrow-btn" aria-label="Next section">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-Screen Editorial Case Study Modal -->
+  <div id="case-study-modal" class="case-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" aria-hidden="true">
+    <div class="case-modal-backdrop" data-close-modal></div>
+    <div class="case-modal-dialog" role="document">
+      <div class="case-modal-topbar">
+        <span class="mono-tag" id="modal-project-index">CASE STUDY</span>
+        <div class="modal-nav-controls">
+          <button type="button" class="modal-step-btn" id="modal-prev-btn" aria-label="Previous project">← Prev</button>
+          <button type="button" class="modal-step-btn" id="modal-next-btn" aria-label="Next project">Next →</button>
+          <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="Close case study">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="case-modal-body" id="case-modal-body">
+        <!-- Populated dynamically by js/projects.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Non-blocking Monochrome Toast Notification -->
+  <div id="toast-notification" class="toast-notification" role="status" aria-live="polite" aria-hidden="true"></div>
+
+  <!-- Pure Frontend JavaScript Modules -->
+  <script src="js/main.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/particles.js" defer></script>
+  <script src="js/projects.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+{
+  "projects": [
+    {
+      "id": "coe-automation",
+      "index": "01",
+      "title": "COE Automation",
+      "category": "fullstack",
+      "categoryLabel": "Full Stack PHP",
+      "shortDescription": "College examination management system streamlining hall-ticket workflows, seat allocation, and academic record processing.",
+      "technologies": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
+      "visualType": "coe-matrix",
+      "screenshotPlaceholder": "assets/images/projects/coe-automation.png",
+      "githubUrl": "",
+      "liveUrl": "",
+      "overview": "COE Automation is a full-stack academic examination management web application built to digitize core Controller of Examinations workflows. It centralizes student exam registrations, hall allocation records, subject mapping, and result administration into a unified browser interface.",
+      "problemStatement": "Manual examination scheduling, student verification, and hall-ticket preparation across multiple departments create administrative bottlenecks, data duplication, and higher risk of scheduling clashes.",
+      "solution": "Engineered a structured PHP and MySQL backend paired with a clean HTML, CSS, and JavaScript interface that organizes student records, exam timetables, and administrative lookups into validated relational tables.",
+      "keyFeatures": [
+        "Structured student examination registration and subject mapping",
+        "Relational MySQL database design for departments, courses, and exam schedules",
+        "Role-separated administrative views for managing exam records",
+        "Client-side and server-side form validation for accurate data entry"
+      ],
+      "challenges": "Designing normalized MySQL schemas capable of keeping student, subject, and session records consistent while keeping search and update queries fast and straightforward in PHP.",
+      "architectureNote": "Structured PHP modules · Normalized MySQL tables · Vanilla JS DOM state"
+    },
+    {
+      "id": "gac-alumni-association",
+      "index": "02",
+      "title": "GAC Alumni Association",
+      "category": "web-json",
+      "categoryLabel": "Web & JSON",
+      "shortDescription": "College alumni management platform connecting former students, batch records, and institutional updates.",
+      "technologies": ["HTML", "CSS", "JavaScript", "PHP", "JSON"],
+      "visualType": "alumni-network",
+      "screenshotPlaceholder": "assets/images/projects/gac-alumni-association.png",
+      "githubUrl": "",
+      "liveUrl": "",
+      "overview": "GAC Alumni Association is a dedicated web platform designed to maintain long-term engagement between graduates and their institution. It provides a structured portal for alumni registration, batch directories, and community announcements.",
+      "problemStatement": "Without a centralized digital directory, alumni contact information, graduation cohorts, and institutional updates quickly become scattered across informal channels.",
+      "solution": "Built a lightweight, responsive portal using HTML, CSS, JavaScript, PHP, and JSON storage structures to register alumni profiles, filter members by graduation year or department, and surface community announcements.",
+      "keyFeatures": [
+        "Alumni registration workflow with structured JSON data persistence",
+        "Interactive directory filtering by batch year and department",
+        "Clean responsive editorial layout accessible across desktop and mobile devices",
+        "PHP-powered form processing with input sanitization"
+      ],
+      "challenges": "Structuring JSON read/write operations safely in PHP to prevent concurrent write collisions and keep directory filtering snappy on the frontend.",
+      "architectureNote": "PHP file-backed JSON endpoints · Responsive UI · Client-side search & filter"
+    },
+    {
+      "id": "vk-motors",
+      "index": "03",
+      "title": "VK Motors",
+      "category": "web-json",
+      "categoryLabel": "Web & JSON",
+      "shortDescription": "Car rental booking and management system featuring vehicle browsing, availability tracking, and booking requests.",
+      "technologies": ["HTML", "CSS", "JavaScript", "PHP", "JSON"],
+      "visualType": "fleet-booking",
+      "screenshotPlaceholder": "assets/images/projects/vk-motors.png",
+      "githubUrl": "",
+      "liveUrl": "",
+      "overview": "VK Motors is a web-based car rental booking and fleet management system enabling customers to browse available vehicles, inspect rental details, and submit reservation requests while giving administrators structured booking oversight.",
+      "problemStatement": "Small-to-mid-sized rental businesses relying on manual booking logs face double-booking errors, unclear vehicle availability, and slow customer inquiry turnaround.",
+      "solution": "Developed an interactive vehicle showcase and booking workflow backed by PHP and JSON data records, pairing dynamic JavaScript filtering with structured booking validation.",
+      "keyFeatures": [
+        "Interactive vehicle catalog with category and availability indicators",
+        "Date-validated rental booking form with instant client-side feedback",
+        "PHP + JSON backend handling vehicle listings and reservation records",
+        "Mobile-friendly reservation layout designed for quick customer completion"
+      ],
+      "challenges": "Synchronizing vehicle availability status with incoming reservation entries in JSON while validating pickup and return date ranges cleanly in JavaScript and PHP.",
+      "architectureNote": "JSON catalog & booking store · PHP request handlers · Interactive fleet UI"
+    },
+    {
+      "id": "cloud-profit-optimization",
+      "index": "04",
+      "title": "Cloud Profit Optimization",
+      "category": "fullstack",
+      "categoryLabel": "Full Stack PHP",
+      "shortDescription": "Resource allocation and profit management system balancing compute workloads, cost parameters, and return metrics.",
+      "technologies": ["PHP", "MySQL"],
+      "visualType": "cloud-allocation",
+      "screenshotPlaceholder": "assets/images/projects/cloud-profit-optimization.png",
+      "githubUrl": "",
+      "liveUrl": "",
+      "overview": "Cloud Profit Optimization is a backend-focused resource allocation and profit management system built with PHP and MySQL. It models resource demand, service cost factors, and allocation efficiency to support profit-oriented scheduling decisions.",
+      "problemStatement": "Inefficient allocation of finite cloud resources leads to either under-utilized capacity or missed high-value workloads, directly eroding net operational profit.",
+      "solution": "Implemented a database-backed PHP application that records resource pools, workload requests, and cost/revenue parameters in MySQL, computing optimal allocation summaries and profit margins.",
+      "keyFeatures": [
+        "Structured MySQL data model for cloud resource units, requests, and cost tiers",
+        "PHP calculation engine evaluating resource utilization and profit yield",
+        "Allocation comparison views highlighting high-efficiency distribution",
+        "Persistent tracking of resource states and historical allocation logs"
+      ],
+      "challenges": "Translating multi-constraint resource allocation logic into clear, maintainable PHP routines backed by accurate MySQL queries.",
+      "architectureNote": "PHP computation layer · Relational MySQL metrics store · Server-rendered summaries"
+    },
+    {
+      "id": "college-attendance-management",
+      "index": "05",
+      "title": "College Attendance Management",
+      "category": "fullstack",
+      "categoryLabel": "Full Stack PHP",
+      "shortDescription": "Student attendance management platform enabling streamlined daily roll-call logging and attendance tracking.",
+      "technologies": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
+      "visualType": "attendance-grid",
+      "screenshotPlaceholder": "assets/images/projects/college-attendance-management.png",
+      "githubUrl": "",
+      "liveUrl": "",
+      "overview": "College Attendance Management is a full-stack academic tracking platform designed to simplify how faculty record daily student attendance and monitor class participation percentages across semesters.",
+      "problemStatement": "Paper-based attendance registers make compiling monthly eligibility reports time-consuming and prone to transcription mistakes.",
+      "solution": "Created a responsive web portal using HTML, CSS, JavaScript, PHP, and MySQL that allows quick session-wise marking, persistent attendance storage, and automated percentage summaries.",
+      "keyFeatures": [
+        "Fast single-screen attendance marking workflow with toggleable status controls",
+        "MySQL persistence organized by department, course, date, and student ID",
+        "Automated calculation of cumulative attendance ratios per student",
+        "Clean dashboard views designed for rapid daily classroom use"
+      ],
+      "challenges": "Preventing duplicate attendance entries for the same class session and optimizing batch insert/update queries in PHP and MySQL.",
+      "architectureNote": "PHP + MySQL batch records · Interactive JS status controls · Responsive tables"
+    },
+    {
+      "id": "ai-career-copilot",
+      "index": "06",
+      "title": "AI Career Copilot",
+      "category": "analytics",
+      "categoryLabel": "Data & Analytics",
+      "shortDescription": "Career guidance and analytics platform visualizing skill alignment, learning paths, and career readiness insights.",
+      "technologies": ["HTML", "CSS", "JavaScript", "PHP", "Chart.js"],
+      "visualType": "career-analytics",
+      "screenshotPlaceholder": "assets/images/projects/ai-career-copilot.png",
+      "githubUrl": "",
+      "liveUrl": "",
+      "overview": "AI Career Copilot is an interactive career guidance and analytics platform built to help students evaluate their technical strengths, explore target roles, and visualize structured skill progression through dynamic charts.",
+      "problemStatement": "Students preparing for technical roles often struggle to translate scattered coursework and skills into a clear, measurable roadmap aligned with target careers.",
+      "solution": "Combined a PHP-backed assessment workflow with JavaScript and Chart.js visualizations to turn user inputs into readable radar, bar, and progression charts alongside structured guidance recommendations.",
+      "keyFeatures": [
+        "Interactive career profile & skill input workflow",
+        "Dynamic Chart.js visualizations illustrating readiness and skill distribution",
+        "PHP backend processing profile inputs and structured guidance logic",
+        "Responsive analytics interface focused on clarity and actionable next steps"
+      ],
+      "challenges": "Mapping qualitative student inputs into clear visual Chart.js datasets that remain legible and responsive across smaller mobile viewports.",
+      "architectureNote": "Chart.js data visualization · PHP backend logic · Vanilla JS interactive state"
+    },
+    {
+      "id": "servicenow-practice-projects",
+      "index": "07",
+      "title": "ServiceNow Practice Projects",
+      "category": "platform",
+      "categoryLabel": "Platform / ITSM",
+      "shortDescription": "Hands-on ServiceNow platform practice focused on incident management workflows and role-based access control.",
+      "technologies": ["ServiceNow Platform"],
+      "visualType": "servicenow-acl",
+      "screenshotPlaceholder": "assets/images/projects/servicenow-practice-projects.png",
+      "githubUrl": "",
+      "liveUrl": "",
+      "overview": "A collection of hands-on enterprise workflow exercises on the ServiceNow platform centered on IT Service Management (ITSM) incident lifecycles and fine-grained Access Control Lists (ACLs).",
+      "problemStatement": "Enterprise service desks require strict governance so incidents route consistently through resolution states while sensitive records remain protected by least-privilege access rules.",
+      "solution": "Configured and tested incident management state transitions, priority rules, and table/field-level Access Control rules within a ServiceNow practice environment.",
+      "keyFeatures": [
+        "End-to-end incident ticket lifecycle modeling (New, In Progress, Resolved, Closed)",
+        "Role-based Access Control List (ACL) configuration and permission testing",
+        "Structured assignment group routing and priority matrix practice",
+        "Verification of read/write record visibility across distinct user roles"
+      ],
+      "challenges": "Understanding ACL evaluation order (table-level vs. field-level rules and role inheritance) and validating that restricted roles cannot bypass record permissions.",
+      "architectureNote": "ServiceNow ITSM · Incident Lifecycle · Role & ACL Governance"
+    }
+  ],
+  "certifications": [
+    {
+      "id": "mongodb-certificate",
+      "title": "MongoDB Certificate",
+      "issuer": "MongoDB",
+      "year": "Completed — Add Year",
+      "status": "verified",
+      "description": "Foundational certification covering document data modeling, CRUD operations, indexing fundamentals, and NoSQL database workflows.",
+      "imagePlaceholder": "assets/images/certificates/mongodb-certificate.png",
+      "verificationUrl": ""
+    },
+    {
+      "id": "certificate-slot-1",
+      "title": "Additional Certificate Slot 01",
+      "issuer": "Issuing Organization (Placeholder)",
+      "year": "YYYY",
+      "status": "placeholder",
+      "description": "Reserved slot for upcoming web development, full-stack engineering, or database certification. Update in data/projects.json.",
+      "imagePlaceholder": "assets/images/certificates/certificate-01.png",
+      "verificationUrl": ""
+    },
+    {
+      "id": "certificate-slot-2",
+      "title": "Additional Certificate Slot 02",
+      "issuer": "Issuing Organization (Placeholder)",
+      "year": "YYYY",
+      "status": "placeholder",
+      "description": "Reserved slot for additional cloud, ITSM, or JavaScript certification. Update in data/projects.json.",
+      "imagePlaceholder": "assets/images/certificates/certificate-02.png",
+      "verificationUrl": ""
+    }
+  ]
+}

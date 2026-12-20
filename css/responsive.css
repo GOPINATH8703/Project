@@ -1,0 +1,318 @@
+/* ==========================================================================
+   GOPINATH — MONOCHROME FULL-PAGE HORIZONTAL PORTFOLIO
+   Responsive Rules (Laptop, Tablet, Mobile)
+   ========================================================================== */
+
+/* Compact laptop screens (e.g. 1280x720 / 1366x768) so Page 1 fits cleanly */
+@media (max-height: 780px) and (min-width: 901px) {
+  :root {
+    --header-height: 62px;
+    --hud-height: 54px;
+  }
+
+  .panel-inner {
+    padding: 16px 52px 22px;
+  }
+
+  .hero-index-strip {
+    padding-bottom: 10px;
+    margin-bottom: 16px;
+  }
+
+  .hero-eyebrow {
+    margin-bottom: 12px;
+  }
+
+  .hero-title {
+    font-size: clamp(1.85rem, 2.8vw, 2.55rem);
+    margin-bottom: 12px;
+  }
+
+  .hero-intro {
+    font-size: 0.94rem;
+    margin-bottom: 18px;
+  }
+
+  .hero-cta-group {
+    margin-bottom: 16px;
+  }
+
+  .profile-frame {
+    max-width: 390px;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 1180px) {
+  .panel-inner {
+    padding: 28px 36px 34px;
+  }
+
+  .skills-horizontal-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .h-timeline-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .spotlight-grid,
+  .resume-sheet-body,
+  .contact-grid,
+  .about-editorial-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .resume-contact-meta {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 900px) {
+  .primary-nav,
+  .header-actions .btn {
+    display: none;
+  }
+
+  .theme-toggle-btn {
+    padding: 8px 10px;
+  }
+
+  .theme-toggle-label {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .header-inner,
+  .hud-inner {
+    padding-inline: 20px;
+  }
+
+  .h-panel {
+    justify-content: flex-start;
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .hero-visual {
+    justify-content: flex-start;
+  }
+
+  .hero-index-strip {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding-bottom: 14px;
+    margin-bottom: 18px;
+  }
+
+  .certifications-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-card {
+    width: 310px;
+  }
+
+  .hud-chapter-name {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --header-height: 58px;
+    --hud-height: 52px;
+  }
+
+  .header-inner,
+  .hud-inner {
+    padding-inline: 16px;
+  }
+
+  .brand-text {
+    font-size: 0.96rem;
+  }
+
+  .viewport-top-fade {
+    height: 72px;
+  }
+
+  .h-panel {
+    padding-bottom: calc(var(--hud-height) + 18px);
+  }
+
+  .panel-inner,
+  .hero-panel .panel-inner {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin-top: 0;
+    margin-bottom: auto;
+    padding: 14px 16px 28px;
+    overflow-x: clip;
+  }
+
+  .panel-header {
+    margin-bottom: 18px;
+  }
+
+  .section-title {
+    font-size: clamp(1.38rem, 5.8vw, 1.8rem);
+    overflow-wrap: break-word;
+  }
+
+  .hero-index-strip {
+    display: none;
+  }
+
+  .hero-grid {
+    gap: 16px;
+  }
+
+  .hero-eyebrow {
+    margin-bottom: 10px;
+    padding: 5px 11px;
+  }
+
+  .hero-eyebrow .mono-tag {
+    font-size: 0.63rem;
+    letter-spacing: 0.1em;
+  }
+
+  .hero-title {
+    font-size: clamp(1.32rem, 5.6vw, 1.78rem);
+    line-height: 1.14;
+    overflow-wrap: break-word;
+    margin-bottom: 10px;
+  }
+
+  .hero-intro {
+    font-size: 0.88rem;
+    line-height: 1.52;
+    margin-bottom: 14px;
+  }
+
+  /* Put primary CTA buttons side-by-side so bottom portrait + details fit cleanly */
+  .hero-cta-group {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+    padding: 10px 10px;
+    font-size: 0.78rem;
+    gap: 6px;
+  }
+
+  .hero-bottom-bar {
+    gap: 10px;
+  }
+
+  .socials-caption {
+    display: none;
+  }
+
+  .social-icon-link {
+    width: 34px;
+    height: 34px;
+  }
+
+  .scroll-cue-btn {
+    padding: 7px 12px;
+    font-size: 0.65rem;
+    letter-spacing: 0.1em;
+  }
+
+  .cue-track {
+    width: 22px;
+  }
+
+  .profile-frame {
+    max-width: 100%;
+    padding: 10px;
+  }
+
+  .profile-frame:hover .profile-corner.tl,
+  .profile-frame.is-dispersed .profile-corner.tl,
+  .profile-frame:hover .profile-corner.tr,
+  .profile-frame.is-dispersed .profile-corner.tr,
+  .profile-frame:hover .profile-corner.bl,
+  .profile-frame.is-dispersed .profile-corner.bl,
+  .profile-frame:hover .profile-corner.br,
+  .profile-frame.is-dispersed .profile-corner.br {
+    transform: none;
+  }
+
+  .profile-corner.tl { top: 0; left: 0; }
+  .profile-corner.tr { top: 0; right: 0; }
+  .profile-corner.bl { bottom: 0; left: 0; }
+  .profile-corner.br { bottom: 0; right: 0; }
+
+  .profile-image-wrap {
+    aspect-ratio: 16 / 9;
+  }
+
+  .profile-caption-bar {
+    padding: 10px 2px 2px;
+    font-size: 0.68rem;
+  }
+
+  .skills-horizontal-grid,
+  .h-timeline-cards,
+  .case-detail-blocks,
+  .form-row-2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .case-detail-box.span-2 {
+    grid-column: span 1;
+  }
+
+  .case-studies-panel .panel-inner {
+    padding: 18px 16px 28px;
+  }
+
+  .project-card {
+    width: min(295px, calc(100vw - 48px));
+  }
+
+  .hud-dots {
+    display: none;
+  }
+
+  .case-study-spotlight,
+  .resume-sheet,
+  .contact-info-panel,
+  .contact-form {
+    padding: 16px;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .resume-sheet-header,
+  .resume-sheet-body,
+  .resume-col-main,
+  .resume-col-side,
+  .resume-project-list li,
+  .resume-contact-meta,
+  .resume-contact-meta span {
+    max-width: 100%;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .resume-name {
+    font-size: 1.35rem;
+  }
+}
